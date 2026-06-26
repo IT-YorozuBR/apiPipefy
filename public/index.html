@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Relatorios de Manutencao</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container header-content">
+      <div>
+        <h1>Relatorios de Manutencao</h1>
+        <p class="subtitle">Registros recebidos do Pipefy</p>
+      </div>
+      <div class="actions">
+        <button id="refresh-btn" class="btn btn-secondary">Atualizar</button>
+        <a id="csv-btn" class="btn btn-primary" href="/api/reports/export.csv">Baixar CSV</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <p id="count" class="count"></p>
+
+    <div class="table-wrapper">
+      <table id="reports-table">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Tipo</th>
+            <th>Qual defeito</th>
+            <th>Descricao do problema</th>
+            <th>Anexos</th>
+            <th>Data de criacao</th>
+          </tr>
+        </thead>
+        <tbody id="reports-body">
+          <!-- preenchido via JavaScript -->
+        </tbody>
+      </table>
+    </div>
+
+    <p id="empty" class="empty" hidden>Nenhum relatorio recebido ainda.</p>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
